@@ -1,0 +1,2 @@
+# yenidepo
+birleştirilecek dosya 
